@@ -74,7 +74,3 @@ http://localhost:3200/
 ```
 
 A porta pode ser alterada pela variável `PORT` no arquivo `.env`.
-
-## Envio da atividade
-
-A entrega deve ser publicada em um repositório público no GitHub. Envie todos os arquivos do projeto, incluindo `server.js`, `package.json`, a pasta `public/`, este `README.md` e o `.env.example`. Depois, copie o endereço do repositório público e envie o link na atividade do Teams.
